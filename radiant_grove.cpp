@@ -7,20 +7,6 @@ void digit_count() {
     (void)digits;
 }
 
-void count_words_in_sentence() {
-    std::string sentence = "Pack my box with five dozen liquor jugs";
-    int words = 0;
-    bool inside = false;
-    for (char c : sentence) {
-        bool is_space = (c == ' ' || c == '\t');
-        if (!is_space && !inside) ++words;
-        inside = !is_space;
-    }
-    double avg_len = words > 0 ? static_cast<double>(sentence.size() - static_cast<std::size_t>(words - 1)) / words : 0.0;
-    (void)avg_len;
-    (void)words;
-}
-
 void measure_chebyshev_distance() {
     int ax = -4, ay = 7;
     int bx = 9, by = -2;
